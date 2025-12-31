@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* Dark variant */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Light theme (default) */
+:root {
+  --bg: 255 255 255;
+  --text: 15 23 42;
+  --muted: 100 116 139;
+  --card: 248 250 252;
+  --border: 226 232 240;
+}
+
+/* Dark theme */
+.dark {
+  --bg: 2 6 23;
+  --text: 226 232 240;
+  --muted: 148 163 184;
+  --card: 15 23 42;
+  --border: 30 41 59;
+}
+
+body {
+  @apply bg-[rgb(var(--bg))] text-[rgb(var(--text))] transition-colors duration-300;
+}
+
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.7s ease forwards;
+}
+
+.delay-150 { animation-delay: .15s; }
+.delay-300 { animation-delay: .3s; }
+
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient 6s ease infinite;
+}
