@@ -1,5 +1,5 @@
 import { FaLinkedin, FaInstagram, FaXTwitter } from "react-icons/fa6";
-import { MdEmail, MdLocationOn } from "react-icons/md";
+import { MdEmail, MdLocationOn ,MdPhone} from "react-icons/md";
 
 const Contact = () => {
   return (
@@ -24,14 +24,20 @@ const Contact = () => {
             <div className="flex items-center gap-4">
               <MdEmail className="text-cyan-500 text-2xl" />
               <span className="text-gray-700 dark:text-gray-300">
-                tarangpatel@email.com
+                tarangpatel1843@gmail.com
+              </span>
+            </div>
+            <div className="flex items-center gap-4">
+              <MdPhone className="text-cyan-500 text-2xl" />
+              <span className="text-gray-700 dark:text-gray-300">
+                74338 22899
               </span>
             </div>
 
             <div className="flex items-center gap-4">
               <MdLocationOn className="text-cyan-500 text-2xl" />
               <span className="text-gray-700 dark:text-gray-300">
-                Gujarat, India
+                Bilimora, Navsari, Gujarat
               </span>
             </div>
 
